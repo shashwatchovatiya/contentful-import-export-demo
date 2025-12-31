@@ -5,7 +5,7 @@ require('dotenv').config();
 
 const spaceId = process.env.CONTENTFUL_SPACE_ID;
 const managementToken = process.env.CONTENTFUL_MANAGEMENT_TOKEN;
-const environmentId = process.env.CONTENTFUL_ENVIRONMENT || 'master';
+const environmentId = process.env.CONTENTFUL_ENVIRONMENT;
 
 if (!spaceId || !managementToken) {
   console.error('Error: CONTENTFUL_SPACE_ID and CONTENTFUL_MANAGEMENT_TOKEN must be provided.');

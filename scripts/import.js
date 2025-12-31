@@ -1,4 +1,4 @@
-    const contentfulImport = require('contentful-import');
+const contentfulImport = require('contentful-import');
 const fs = require('fs');
 const path = require('path');
 const cron = require('node-cron');
